@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact Us - Frontend Wizards</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="about_me.html">About Me</a>
+      <a href="contact.html" class="active">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <h2>Contact Us</h2>
+    <form novalidate>
+      <label for="name">Full Name</label>
+      <input id="name" data-testid="test-contact-name" aria-describedby="error-name" required>
+      <p id="error-name" data-testid="test-contact-error-name" class="error"></p>
+
+      <label for="email">Email</label>
+      <input id="email" type="email" data-testid="test-contact-email" aria-describedby="error-email" required>
+      <p id="error-email" data-testid="test-contact-error-email" class="error"></p>
+
+      <label for="subject">Subject</label>
+      <input id="subject" data-testid="test-contact-subject" aria-describedby="error-subject" required>
+      <p id="error-subject" data-testid="test-contact-error-subject" class="error"></p>
+
+      <label for="message">Message</label>
+      <textarea id="message" data-testid="test-contact-message" aria-describedby="error-message" required></textarea>
+      <p id="error-message" data-testid="test-contact-error-message" class="error"></p>
+
+      <button type="submit" data-testid="test-contact-submit">Submit</button>
+      <p data-testid="test-contact-success" class="success"></p>
+    </form>
+  </main>
+  <footer>©️moses okonkwo</footer>
+
+
+  <script src="contact.js"></script>
+</body>
+</html>
