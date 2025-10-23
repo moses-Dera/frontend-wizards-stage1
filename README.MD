@@ -1,18 +1,18 @@
-# 🧙‍♂️ Frontend Wizards – Stage 1 Task
+#  Frontend Wizards – Stage 1 Task
 
-## 🚀 Overview
+## Overview
 This project is the **Stage 1 Task** of the **Frontend Wizards Internship (HNG 13)**.  
 It extends the **Stage 0 Profile Card** into a **multi-page, responsive, and accessible web application**.
 
 ---
 
-## 🧩 Pages
+##  Pages
 
-### 🏠 Home Page
+### Home Page
 - Displays the Stage 0 profile card.
 - Navigation links to “About Me” and “Contact Us” pages.
 
-### 📄 About Me Page
+### About Me Page
 - Structured using semantic HTML (`<main>`, `<section>`, `<h2>`, etc.).
 - Contains the following sections with `data-testid` attributes:
   - Bio  
@@ -21,7 +21,7 @@ It extends the **Stage 0 Profile Card** into a **multi-page, responsive, and acc
   - Note to future self  
   - Extra thoughts  
 
-### 📬 Contact Us Page
+###  Contact Us Page
 - Includes fields for:
   - Full Name — `test-contact-name`  
   - Email — `test-contact-email`  
@@ -36,7 +36,7 @@ It extends the **Stage 0 Profile Card** into a **multi-page, responsive, and acc
 
 ---
 
-## 🧠 Accessibility & Responsiveness
+##  Accessibility & Responsiveness
 - Semantic HTML structure  
 - Screen reader-friendly  
 - Keyboard navigable  
@@ -44,7 +44,7 @@ It extends the **Stage 0 Profile Card** into a **multi-page, responsive, and acc
 
 ---
 
-## ⚙️ Technologies Used
+##  Technologies Used
 - **HTML5**  
 - **CSS3 (Flexbox + Media Queries)**  
 - **JavaScript (Client-side Validation)**  
@@ -58,13 +58,13 @@ It extends the **Stage 0 Profile Card** into a **multi-page, responsive, and acc
 
 ---
 
-## 🌍 Live Site
+##  Live Site
 🔗 **Live Demo:** [https://moses-dera.github.io/frontend-wizards-stage1/](https://moses-dera.github.io/frontend-wizards-stage1/)  
 🔗 **GitHub Repo:** [https://github.com/moses-dera/frontend-wizards-stage1](https://github.com/moses-dera/frontend-wizards-stage1)
 
 ---
 
-## 👀 Live Review Instructions
+##  Live Review Instructions
 1. Visit the live site: [**https://moses-dera.github.io/frontend-wizards-stage1/**](https://moses-dera.github.io/frontend-wizards-stage1/)
 2. Navigate through the **Home**, **About Me**, and **Contact Us** pages.
 3. On the Contact Page:
@@ -76,7 +76,7 @@ It extends the **Stage 0 Profile Card** into a **multi-page, responsive, and acc
 
 ---
 
-## ✨ Author
+## Author
 **Moses Okonkwo**  
  Web Developer  
 🔗 [GitHub](https://github.com/moses-dera)
